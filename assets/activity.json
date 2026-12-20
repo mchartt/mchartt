@@ -1,9 +1,9 @@
 {
   "source": "GitHub public profile calendar",
-  "from_date": "2025-12-20",
-  "to_date": "2026-12-19",
-  "total": 1401,
-  "active_days": 56,
-  "current_streak": 10,
+  "from_date": "2025-12-21",
+  "to_date": "2026-12-20",
+  "total": 1442,
+  "active_days": 57,
+  "current_streak": 11,
   "longest_streak_in_window": 13
 }
